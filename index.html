@@ -97,5 +97,6 @@ addEventListener('hashchange',show);show();
 addEventListener('claude:export',e=>e.detail.setRows('#main',P.flatMap(p=>p.items.map(([n,name,why,price,link])=>({Fase:p.tab,Produto:name,Detalhe:why,'Preço ref.':brl(price),Link:'https://meli.la/'+link})))));
 }
 </script>
+<script>if(location.hash==="#reels"){document.body.innerHTML='<div style="font:20px sans-serif;padding:30px;line-height:2.4"><a href="reel-bolsa-maternidade.mp4" download>Bolsa maternidade</a><br><a href="reel-baba-eletronica.mp4" download>Babá eletrônica</a><br><a href="reel-carrinho.mp4" download>Carrinho</a></div>'}</script>
 </body>
 </html>
