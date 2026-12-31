@@ -24,6 +24,10 @@ nav{display:flex;gap:8px;overflow-x:auto;padding:20px 0 16px;scrollbar-width:non
 nav a{flex:none;text-decoration:none;color:var(--plum);background:#fff;border:2px solid var(--plum);border-radius:999px;padding:10px 16px;font-weight:800;font-size:15px;min-height:44px;display:flex;align-items:center}
 nav a[aria-current=true]{background:var(--plum);color:#fff}
 nav a:focus-visible,.go:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.grupo{display:flex;align-items:center;gap:12px;margin-top:18px;background:var(--plum);color:#fff;text-decoration:none;border-radius:16px;padding:12px 16px;min-height:44px}
+.grupo svg{flex:none;width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linejoin:round;stroke-linecap:round}
+.grupo strong{display:block;font-size:17px;font-weight:900;line-height:1.2}.grupo small{font-size:14px}
+.grupo:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
 main{padding:20px 16px 8px}
 .phase h2{font-size:28px;line-height:1.1;margin:8px 0 4px;font-weight:900}
 .phase .lead{margin:0 0 16px;color:var(--soft);font-weight:700}
@@ -50,6 +54,7 @@ footer p{margin:0 0 6px}
   <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#fff"/><path d="M22 52h56a28 22 0 0 1-56 0z" fill="#3b1f3a"/><path d="M50 52V24a28 28 0 0 1 28 28z" fill="#ffcf3f"/><circle cx="34" cy="80" r="7" fill="#3b1f3a"/><circle cx="66" cy="80" r="7" fill="#3b1f3a"/><path d="M78 52l8-14" stroke="#3b1f3a" stroke-width="5" stroke-linecap="round"/></svg>
   <div><h1>Listinha da Mamãe</h1><p class="sub">O que comprar em cada fase do bebê, com as melhores avaliações do Mercado Livre.</p></div>
  </div>
+ <a class="grupo" href="grupos/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path d="M8.500 10.500h7M8.500 13.500h4.500"/></svg><span><strong>Entre no grupo de achadinhos</strong><small>É gratuito, no WhatsApp ou no Telegram</small></span></a>
  <nav id="tabs" aria-label="Fases"></nav>
 </div></header>
 <main class="wrap" id="main"></main>
